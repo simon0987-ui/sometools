@@ -1,0 +1,10 @@
+{
+  "name": "photo walk",
+  "description": "根据心情定制探索路线，助你边逛边拍、结识新友并一键分享精彩生活。",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
